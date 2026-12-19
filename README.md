@@ -4,9 +4,9 @@
 
 A train ticket dated tomorrow. A hole punched through the date. A passenger who looks exactly like you.
 
-[![Tomorrow’s Ticket — watch the five-shot mystery](https://raw.githubusercontent.com/MaheshMakwanaOfficial/creator-video-skills/main/assets/ticket.svg)](https://github.com/MaheshMakwanaOfficial/creator-video-skills/blob/main/assets/intro.mp4)
+[![Tomorrow’s Ticket — watch the five-shot mystery](https://raw.githubusercontent.com/MaheshMakwanaOfficial/creator-video-skills/main/assets/ticket.svg)](https://github.com/MaheshMakwanaOfficial/creator-video-skills/raw/refs/heads/main/assets/intro.mp4)
 
-**[▶ Watch the 22-second trailer](https://github.com/MaheshMakwanaOfficial/creator-video-skills/blob/main/assets/intro.mp4)** &nbsp; · &nbsp; **[Get Creator Video Skills](https://github.com/MaheshMakwanaOfficial/creator-video-skills)**
+**[↓ Get the 22-second trailer (MP4)](https://github.com/MaheshMakwanaOfficial/creator-video-skills/raw/refs/heads/main/assets/intro.mp4)** &nbsp; · &nbsp; **[Get Creator Video Skills](https://github.com/MaheshMakwanaOfficial/creator-video-skills)**
 
 I’m Mahesh. I built **Cutboard** to try a different edit before recording a single line. In the story above, the most interesting shot has no dialogue. Cut that pause in half and see how the ending feels.
 
