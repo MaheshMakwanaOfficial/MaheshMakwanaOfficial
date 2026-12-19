@@ -1,23 +1,23 @@
-[![Mahesh Makwana — I build tools for video storytellers](https://raw.githubusercontent.com/MaheshMakwanaOfficial/MaheshMakwanaOfficial/main/profile.svg)](https://github.com/MaheshMakwanaOfficial/creator-video-skills)
+[![Mahesh Makwana — AI video tools for storytellers](https://raw.githubusercontent.com/MaheshMakwanaOfficial/MaheshMakwanaOfficial/main/studio.jpg)](https://github.com/MaheshMakwanaOfficial/creator-video-skills)
 
-## How much suspense can you fit into 12 seconds?
+**What if your phone rang and the caller was you, ten years from now?**
 
-A train ticket dated tomorrow. A hole punched through the date. A passenger who looks exactly like you.
+I’m Mahesh. I make animated stories, sports shorts and documentaries. I’ve turned the decisions behind those videos into 12 directing skills you can try with your own ideas.
 
-[![Tomorrow’s Ticket — watch the five-shot mystery](https://raw.githubusercontent.com/MaheshMakwanaOfficial/creator-video-skills/main/assets/ticket.svg)](https://github.com/MaheshMakwanaOfficial/creator-video-skills/raw/refs/heads/main/assets/intro.mp4)
+## Creator Video Skills
 
-**[↓ Get the 22-second trailer (MP4)](https://github.com/MaheshMakwanaOfficial/creator-video-skills/raw/refs/heads/main/assets/intro.mp4)** &nbsp; · &nbsp; **[Get Creator Video Skills](https://github.com/MaheshMakwanaOfficial/creator-video-skills)**
+[![Watch the Creator Video Skills showreel featuring 12 examples from my projects](https://raw.githubusercontent.com/MaheshMakwanaOfficial/creator-video-skills/main/assets/showreel.webp)](https://github.com/MaheshMakwanaOfficial/creator-video-skills/raw/refs/heads/main/assets/showreel.mp4)
 
-I’m Mahesh. I built **Cutboard** to try a different edit before recording a single line. In the story above, the most interesting shot has no dialogue. Cut that pause in half and see how the ending feels.
+**[↓ Get the showreel](https://github.com/MaheshMakwanaOfficial/creator-video-skills/raw/refs/heads/main/assets/showreel.mp4)** &nbsp; · &nbsp; **[Browse the 12 skills](https://github.com/MaheshMakwanaOfficial/creator-video-skills#choose-a-skill)** &nbsp; · &nbsp; **[Explore the GitHub project](https://github.com/MaheshMakwanaOfficial/creator-video-skills)**
 
-### Make a cut of your own
+- **IFNation** — Start with an impossible phone call and follow the consequences.
+- **Goalfund** — Turn seven minutes of added time into a football story.
+- **The Shelter Log** — Build suspense around a snowbound lodge.
 
-| Start with | Try |
-| --- | --- |
-| A story with a twist | [POV Story](https://github.com/MaheshMakwanaOfficial/creator-video-skills/tree/main/skills/pov-story) · Turn a single prop into a reveal. |
-| A device you’re curious about | [3D Explainer Short](https://github.com/MaheshMakwanaOfficial/creator-video-skills/tree/main/skills/mechanism-short) · Follow one moving part through a cutaway. |
-| An hour of conversation | [Interview Edit](https://github.com/MaheshMakwanaOfficial/creator-video-skills/tree/main/skills/interview-edit) · Build a short sequence with the source timecodes intact. |
+## Cutboard
 
-[Browse all 12 skills](https://github.com/MaheshMakwanaOfficial/creator-video-skills#choose-a-skill) · [Download the offline editor and examples](https://github.com/MaheshMakwanaOfficial/creator-video-skills/archive/refs/heads/main.zip)
+[![Edit the timing of a five-shot mystery in Cutboard](https://raw.githubusercontent.com/MaheshMakwanaOfficial/creator-video-skills/main/assets/editor.jpg)](https://github.com/MaheshMakwanaOfficial/creator-video-skills/archive/refs/heads/main.zip)
 
-If you try the story, [share your alternate ending](https://github.com/MaheshMakwanaOfficial/creator-video-skills/issues). I’d love to see what you can do with those last three seconds.
+Try it with a free browser editor. Add your stills, move through the shots and see how a pause changes the story. Export a silent video draft, subtitles or a shot list.
+
+**[Get Cutboard](https://github.com/MaheshMakwanaOfficial/creator-video-skills/archive/refs/heads/main.zip)** · [Download the offline kit](https://github.com/MaheshMakwanaOfficial/creator-video-skills/archive/refs/heads/main.zip) · [Suggest a skill](https://github.com/MaheshMakwanaOfficial/creator-video-skills/issues)
